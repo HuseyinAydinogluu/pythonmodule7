@@ -14,33 +14,33 @@ class Creature(ABC):
         return f"{self.name} is a {self.type_} type Creature"
 
 
-class Flameling(Creature):
+class September(Creature):
     def __init__(self) -> None:
-        super().__init__("Flameling", "Fire")
+        super().__init__("September", "Fire")
 
     def attack(self) -> str:
-        return "Flameling uses Ember!"
+        return "September uses Ember!"
 
 
-class Pyrodon(Creature):
+class Dracarys(Creature):
     def __init__(self) -> None:
-        super().__init__("Pyrodon", "Fire/Flying")
+        super().__init__("Dracarys", "Fire/Flying")
 
     def attack(self) -> str:
-        return "Pyrodon uses Flamethrower!"
+        return "Dracarys uses Dragon's Breath!"
 
 
-class Aquabub(Creature):
+class Nemo(Creature):
     def __init__(self) -> None:
-        super().__init__("Aquabub", "Water")
+        super().__init__("Nemo", "Water")
 
     def attack(self) -> str:
-        return "Aquabub uses Water Gun!"
+        return "Nemo uses Bubble Gun!"
 
 
-class Torragon(Creature):
+class Kraken(Creature):
     def __init__(self) -> None:
-        super().__init__("Torragon", "Water")
+        super().__init__("Kraken", "Water")
 
     def attack(self) -> str:
-        return "Torragon uses Hydro Pump!"
+        return "Kraken uses  Tentacle Attack!"
